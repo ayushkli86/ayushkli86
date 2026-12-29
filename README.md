@@ -1,3 +1,5 @@
+[![committers.top badge](https://user-badge.committers.top/nepal/ayushkli86.svg)](https://committers.top/nepal)
+
 <h1 align="center">Hi, I'm Ayush Katwal 👋</h1>
 <p align="center">
   <strong>BEIT Student · Software Developer · Backend & Applied AI</strong><br />
