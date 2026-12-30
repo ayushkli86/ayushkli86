@@ -2,7 +2,7 @@
 
 <h1 align="center">Hi, I'm Ayush Katuwal </h1>
 <p align="center">
-  <strong>BEIT Student · Software Developer · Backend & Applied AI</strong><br />
+  <strong>BEIT Student · Software Developer · Aspiring Defensive Cybersecurity Analyst</strong><br />
   Nepal · Building useful software, learning by shipping, and improving one project at a time.
 </p>
 
@@ -12,15 +12,18 @@
   <a href="mailto:katuwalayush616@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-## About
+## About Me
 
-I'm a BEIT student focused on building practical software and developing strong software-engineering fundamentals. I enjoy working across the backend, product interface, databases, and deployment rather than stopping at a demo.
+I'm a Bachelor of Engineering in Information Technology (BEIT) student with a background in software development. I'm currently transitioning my learning and career focus toward **Defensive Cybersecurity**, with the goal of becoming a **Cybersecurity Analyst**.
 
-My main interests are backend engineering, API design, database-backed applications, applied AI, and developer tools. I learn by building complete projects, documenting decisions, testing behavior, and iterating on real problems.
+I'm eager to learn, explore security challenges, and build practical skills in identifying vulnerabilities, understanding threats, monitoring systems, and helping protect applications and infrastructure. My software-development experience gives me a useful foundation for understanding how applications are built and where security weaknesses can arise.
 
-- **Looking for:** Software engineering internships, trainee roles, and collaborative projects.
-- **Currently focused on:** Python, FastAPI, PostgreSQL, TypeScript, system design, testing, and deployment.
-- **Also exploring:** Rust, retrieval-augmented generation, computer vision, and AI-assisted developer tools.
+- **Career focus:** Working toward an entry-level Defensive Cybersecurity Analyst role.
+- **Eager to learn:** Motivated to explore new tools, technologies, and security practices.
+- **Fast learner:** Able to understand new concepts quickly and adapt to unfamiliar technologies.
+- **Problem-solving:** Enjoy investigating issues, analysing problems, and finding practical solutions.
+- **Technical foundation:** Python, Linux, software development, APIs, databases, Git, testing, and debugging.
+- **Currently learning:** Cybersecurity fundamentals, threat analysis, vulnerability management, security monitoring, and incident-response fundamentals.
 - **Based in:** Nepal.
 
 ## Selected Projects
@@ -34,20 +37,27 @@ My main interests are backend engineering, API design, database-backed applicati
 | [OpenCodeRust](https://github.com/ayushkli86/OpenCodeRust) | Rust-based coding-agent CLI/TUI exploring sessions, tool execution, MCP, and LSP integration. | Rust, TypeScript |
 | [GPU Lending Platform](https://github.com/ayushkli86/gpu-lending-platform) | Multi-tenant GPU inventory and rental workflows with metering, billing, and monitoring concepts. | Node.js, TypeScript, PostgreSQL, Redis |
 
-## Tools I Work With
+## Technical Foundation
 
-**Backend:** Python, FastAPI, REST APIs, PostgreSQL, SQLite, Redis  
-**Frontend:** TypeScript, JavaScript, React, HTML, CSS  
-**Mobile & systems:** Flutter, Dart, Kotlin, Rust  
-**Engineering workflow:** Git, Linux, Docker, CI/CD, API testing, debugging
+**Programming & development:** Python, TypeScript, JavaScript, React, FastAPI, REST APIs  
+**Data:** PostgreSQL, SQLite, Redis  
+**Systems & tools:** Linux, Git, Docker, Flutter, Dart, Rust  
+**Engineering practices:** API testing, debugging, CI/CD, documentation
 
-## What I'm Improving Next
+## Defensive Cybersecurity Learning Path
 
-- Writing maintainable, well-tested backend code.
-- Designing reliable APIs, database schemas, and background jobs.
-- Improving observability, security, and deployment practices.
-- Building stronger DSA, problem-solving, and code-review habits.
-- Contributing to open-source projects and learning from experienced engineers.
+- Building a foundation in security principles, the CIA triad, common threats, vulnerabilities, and risk.
+- Learning defensive practices such as secure configuration, patching, access control, logging, and monitoring.
+- Exploring application security, secure coding, authentication, authorization, and dependency security.
+- Developing familiarity with vulnerability assessment, incident-response fundamentals, and security frameworks.
+- Practising through ethical labs, documentation, and responsible open-source contributions.
+
+## Strengths
+
+- Fast learner who adapts to unfamiliar tools and concepts.
+- Curious, self-motivated, and eager to learn continuously.
+- Analytical problem-solving and debugging.
+- Comfortable learning through hands-on projects and collaboration.
 
 ## A Note on My Work
 
